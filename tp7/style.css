@@ -1,0 +1,120 @@
+/* ── Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Página: fondo verde lima exacto #c0ff72 ── */
+body {
+  background-color: #c0ff72;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Contenedor principal: las dos tarjetas lado a lado ── */
+.pagina {
+  background-color: #c0ff72;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 60px 40px;
+}
+
+/* ══════════════════════════════════
+   TARJETA IZQUIERDA
+   Fondo gris #a6a6a6, padding ~50px,
+   cuadro blanco interior centrado
+══════════════════════════════════ */
+.tarjeta-izq {
+  background-color: #a6a6a6;
+  width: 395px;
+  height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  flex-shrink: 0;
+}
+
+.cuadro-blanco-izq {
+  background-color: #ffffff;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.titulo {
+  font-family: Arial Black, Arial, sans-serif;
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: #000000;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+/* ══════════════════════════════════
+   TARJETA DERECHA
+   Cuadro blanco con flor sobresaliendo
+   por encima del borde superior
+══════════════════════════════════ */
+.tarjeta-der-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 305px;
+  flex-shrink: 0;
+}
+
+/* Flor encima del cuadro blanco */
+.flor {
+  position: relative;
+  z-index: 2;
+  width: 130px;
+  /* Solapar con el cuadro blanco de abajo */
+  margin-bottom: -30px;
+  /* Sin fondo - imagen PNG con transparencia */
+}
+
+/* Cuadro blanco de la tarjeta derecha */
+.tarjeta-der {
+  background-color: #ffffff;
+  width: 100%;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Padding top grande para dejar espacio a la flor */
+  padding: 55px 30px 45px 30px;
+  gap: 28px;
+  position: relative;
+  z-index: 1;
+}
+
+.titulo-der {
+  font-family: Arial Black, Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #000000;
+  letter-spacing: 0.02em;
+  text-align: center;
+  line-height: 1;
+}
+
+.texto-der {
+  font-family: Arial, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: #222222;
+  text-align: center;
+  line-height: 1.7;
+}
